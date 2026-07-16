@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Social Science Project</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm 15mm;
+            background-color: #FAF4E8; /* Soft, warm, unbleached paper tone */
+        }
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #2b2b2b;
+            margin: 0;
+            padding: 0;
+            font-size: 11.5pt;
+            line-height: 1.7;
+        }
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        h1, h2, h3 {
+            color: #8C3A27; /* Terracotta/Brick red accent */
+        }
+        h1 {
+            text-align: center;
+            font-size: 20pt;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #8C3A27;
+            padding-bottom: 10px;
+        }
+        h2 {
+            font-size: 15pt;
+            margin-top: 35px;
+            border-left: 4px solid #8C3A27;
+            padding-left: 12px;
+            page-break-after: avoid;
+        }
+        h3 {
+            font-size: 13pt;
+            margin-top: 25px;
+            font-style: italic;
+            page-break-after: avoid;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        .cover-page {
+            text-align: center;
+            padding: 80px 40px;
+            border: 5px double #8C3A27;
+            height: 950px; /* Force it to take up most of the first page naturally */
+            margin-bottom: 50px;
+        }
+        .school-name {
+            font-size: 18pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 60px;
+        }
+        .project-title {
+            font-size: 26pt;
+            font-weight: bold;
+            margin: 40px 0;
+            line-height: 1.3;
+        }
+        .student-details {
+            margin-top: 80px;
+            font-size: 14pt;
+            text-align: left;
+            padding-left: 20%;
+            line-height: 2.2;
+        }
+        .placeholder {
+            color: #555;
+            background-color: #f0e9d8;
+            padding: 2px 8px;
+            border: 1px dashed #a3957a;
+            font-style: italic;
+        }
+        .art-box {
+            border: 2px dashed #b8860b;
+            background-color: #Fdfbf7;
+            padding: 60px 20px;
+            text-align: center;
+            margin: 25px 0;
+            font-style: italic;
+            color: #777;
+            page-break-inside: avoid;
+        }
+        .summary-report {
+            border: 2px solid #8C3A27;
+            padding: 20px;
+            background-color: #ffffff;
+            margin-bottom: 40px;
+        }
+        .toc-table {
+            width: 100%;
+            margin-top: 30px;
+            border-collapse: collapse;
+        }
+        .toc-table td {
+            padding: 10px 0;
+            border-bottom: 1px dotted #ccc;
+            font-size: 12.5pt;
+        }
+        .toc-table td.page-num {
+            text-align: right;
+            font-weight: bold;
+        }
+        ul {
+            margin-bottom: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Styles for the new download button container */
+        .download-container {
+            text-align: center;
+            padding: 20px;
+            background-color: #fff;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #8C3A27;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            font-size: 12pt;
+            font-weight: bold;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+        .download-btn:hover {
+            background-color: #6E2D1E;
+        }
+        .download-btn:active {
+            transform: scale(0.98);
+        }
+        .download-btn svg {
+            margin-right: 10px;
+        }
+
+        /* Hides the download button layout entirely when printing/saving to PDF */
+        @media print {
+            .download-container {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Download Button Container -->
+    <div class="download-container">
+        <a href="https://github.com/vajcodenis/X/releases/download/2026/Interdisciplinary_Project.pdf" download="Odisha_Handlooms_Project.pdf" class="download-btn" style="text-decoration: none;">
+            <!-- SVG Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Download PDF
+        </a>
+    </div>
+
+    <!-- Cover Page -->
+    <div class="cover-page">
+        <div class="school-name"><span class="placeholder">ODM PUBLIC SCHOOL</span></div>
+        <div style="font-size: 16pt; margin-bottom: 20px;">Class X Social Science Project (2026-27)</div>
+        <div style="font-size: 14pt; font-style: italic;">Interdisciplinary Project: History, Geography, Economics</div>
+        
+        <div class="project-title">The Impact of Globalization & Transportation on Traditional Odishan Handlooms</div>
+        
+
+        <div class="student-details">
+            <b>By:</b> <span class="placeholder">ARNAB ANKIT</span><br>
+            <b>Class & Section:</b> <span class="placeholder">X B</span><br>
+            <b>Submitted to:</b> <span class="placeholder"></span>
+        </div>
+    </div>
+
+    <!-- Acknowledgements -->
+    <h1>Acknowledgements</h1>
+    <p>I would like to express my special thanks of gratitude to my Social Science teachers <span class="placeholder">Bijay Kumar Sir, Navneet Ma'am & Priti Ma'am Respectively</span>who gave me the golden opportunity to do this wonderful Interdisciplinary Project on the topic <b>"The Impact of Globalization & Transportation on Traditional Odishan Handlooms."</b></p>
+    <p>This project helped me learn how the concepts of Geography, History, and Economics connect to the real-world artisans of Odisha. I came to know about so many new things while researching this topic. I would also like to thank my parents and friends who helped me a lot in finalizing this project within the limited time frame.</p>
+    <p style="text-align: right; margin-top: 40px; font-weight: bold;">
+        <span class="placeholder">ARNAB ANKIT</span><br>
+        Class X
+    </p>
+
+    <!-- Index -->
+    <h1 style="margin-top: 60px;">Index</h1>
+    <table class="toc-table">
+        <tr><td>1. Acknowledgements</td><td class="page-num">0</td></tr>
+        <tr><td>2. Summary Report</td><td class="page-num">0</td></tr>
+        <tr><td>3. Introduction: The Pride of Odisha</td><td class="page-num">1</td></tr>
+        <tr><td>4. Geography: Transport Routes and Handloom Hubs</td><td class="page-num">2</td></tr>
+        <tr><td>5. History: Weaving the Global World</td><td class="page-num">3</td></tr>
+        <tr><td>6. Economics: Globalization and the Weavers</td><td class="page-num">4</td></tr>
+        <tr><td>7. Conclusion</td><td class="page-num">5</td></tr>
+        <tr><td>8. Bibliography</td><td class="page-num">6</td></tr>
+    </table>
+
+    <!-- Summary Report -->
+    <h1 style="margin-top: 60px;">Summary Report</h1>
+    <div class="summary-report">
+        <h2>1. Objectives Realized</h2>
+        <ul>
+            <li>To understand how local industries (like Sambalpuri handlooms) are affected by global economic trends.</li>
+            <li>To analyze the importance of roadways and railways in connecting rural weavers to national and international markets.</li>
+            <li>To synthesize knowledge from History, Geography, and Economics into a single case study of Odisha's cultural heritage.</li>
+        </ul>
+
+        <h2>2. Calendar of Activities</h2>
+        <ul>
+            <li><b>Day 1:</b> Topic selection, finalization of structure, and creating the Cover Page.</li>
+            <li><b>Day 2-3:</b> Gathering secondary data on Sambalpuri textiles and identifying geographical transport networks (NH53, railways).</li>
+            <li><b>Day 4-5:</b> Drafting the historical context and economic analysis of multinational corporations vs. local artisans.</li>
+            <li><b>Day 6:</b> Integrating art forms (sketching borders, pasting newspaper clippings).</li>
+            <li><b>Day 7:</b> Final review, compiling bibliography, and writing the summary report.</li>
+        </ul>
+    </div>
+
+    <!-- Introduction -->
+    <h1>Introduction: The Pride of Odisha</h1>
+    <p>Odisha is renowned worldwide for its rich cultural heritage, particularly its exquisite handloom textiles. Traditional fabrics like Sambalpuri Ikat, Khandua, Bomkai, and Berhampuri Patta are not just pieces of cloth; they are woven stories representing centuries of authentic culture and craftsmanship. These textiles are deeply intertwined with the social, religious, and economic life of the state, prominently featured in traditions associated with Lord Jagannath.</p>
+    
+
+    <p>However, these traditional industries do not exist in isolation. They are part of a massive, interconnected global network. This project investigates how the handloom sector of Odisha functions as a lifeline for thousands of rural artisans. By integrating the concepts of Geography, History, and Economics, this project explores how physical transportation networks bring these goods to market, how historical trade shaped the craft, and how modern globalization presents both massive challenges and new opportunities for Odishan weavers.</p>
+
+
+    <!-- Geography Section -->
+    <h1>Geography: Transport Routes and Handloom Hubs</h1>
+    <h2>Lifelines of the Local Economy</h2>
+    <p>As studied in the Geography chapter <i>"Lifelines of National Economy,"</i> transportation and communication are the arteries of any economic activity. For the weavers of western Odisha (such as in Bargarh, Sonepur, and Sambalpur), roads and railways are absolutely vital for survival.</p>
+    
+    <h3>The Role of Roadways</h3>
+    <p>Raw materials such as cotton yarn and chemical dyes are not always available directly in the weaving villages. Roadways play a critical role in providing door-to-door service. National Highways, such as NH 53 (which connects Kolkata to Surat via Sambalpur and Bargarh), act as the primary conduit for transporting heavy bundles of yarn to the weavers and carrying finished sarees back to urban markets.</p>
+
+    <h3>The Impact of Railways</h3>
+    <p>While roadways offer rural connectivity, the Indian Railways are essential for the bulk transport of these textiles across the country. The East Coast Railway (ECoR) network enables traders to ship large quantities of Sambalpuri textiles to major textile hubs like Surat, Delhi, and Mumbai at a lower freight cost. Without this dense network of transport, the intricate art of Odishan weavers would remain confined to local village markets, drastically reducing their income.</p>
+
+
+    <!-- History Section -->
+    <h1>History: Weaving the Global World</h1>
+    <h2>Historical Trade Routes of Kalinga</h2>
+    <p>The chapter <i>"The Making of a Global World"</i> teaches us that globalization is not a modern phenomenon but a process with a long history of trade, migration, and capital movement. The history of Odisha’s textiles is a perfect example of this.</p>
+
+    <p>Historically, the region of Odisha (ancient Kalinga) was a major maritime power. Historical records and traditions, such as the *Boita Bandana* festival, celebrate the glorious maritime history where sadhabas (traders) would sail to distant lands like Bali, Java, Sumatra, and Borneo (modern-day Indonesia). Textiles were a crucial part of this trade.</p>
+
+    <h3>The Exchange of Techniques</h3>
+    <p>The famous 'Ikat' weaving technique—where the yarn is tie-dyed before weaving to create complex patterns—is shared across several cultures. The historical trade routes facilitated an exchange of artistic ideas between Southeast Asia, Gujarat, and Odisha. The demand for these fine Indian textiles in pre-colonial global markets highlights how Odisha was historically integrated into an early global economy.</p>
+
+
+
+    <!-- Economics Section -->
+    <h1>Economics: Globalization and the Weavers</h1>
+    <h2>The Double-Edged Sword of Globalization</h2>
+    <p>In Economics, the chapter <i>"Globalisation and the Indian Economy"</i> discusses the integration of domestic markets with the global economy. For the traditional weavers of Odisha, globalization acts as a double-edged sword.</p>
+
+    <h3>The Challenges from MNCs and Powerlooms</h3>
+    <p>The primary negative impact of globalization on local weavers is the fierce competition from machine-made clothes and multinational corporations (MNCs). Powerloom factories can produce fabrics that look similar to Sambalpuri or Bomkai designs at a fraction of the cost and time. Since many consumers prioritize lower prices over authentic craftsmanship, traditional handloom weavers face declining sales and immense pressure on their livelihoods.</p>
+
+    <h3>Opportunities and Protective Measures</h3>
+    <p>Conversely, globalization also offers unprecedented opportunities. E-commerce platforms and social media allow local Odishan cooperatives (like Boyanika or Sambalpuri Bastralaya) to sell directly to an international audience, eliminating exploitative middlemen. Furthermore, global intellectual property laws have allowed textiles like Sambalpuri Ikat and Khandua to receive Geographical Indication (GI) tags. This protects the authentic culture and ensures that machine-made copies cannot legally be sold under these traditional names, preserving the identity of the region.</p>
+
+
+    <!-- Conclusion -->
+    <h1>Conclusion</h1>
+    <p>This interdisciplinary project has demonstrated that the survival and prosperity of traditional Odishan handlooms cannot be understood through a single lens. </p>
+    <p>Through <b>Geography</b>, we see that robust transportation networks—specifically roads and railways—are the lifelines that connect remote weavers in places like Bargarh and Nuapatna to raw materials and global consumers. Through <b>History</b>, we acknowledge that Odisha has always been a vital player in the global trade network, exporting its rich textiles across the seas since the era of ancient Kalinga. Through <b>Economics</b>, we understand the complex modern challenges these artisanal face due to globalization, as well as the modern digital tools and GI tags that can help protect their heritage.</p>
+    <p>Ultimately, preserving this authentic culture requires a balance: leveraging modern transport and global digital markets while actively protecting artisans from the threat of cheap, machine-made imitations.</p>
+
+    <!-- Bibliography -->
+    <h1 style="margin-top: 60px;">Bibliography</h1>
+    <p>The following resources were consulted for the research and data collection for this project:</p>
+    <ul>
+        <li><b>Textbooks:</b>
+            <ul>
+                <li>NCERT, <i>Contemporary India II</i> (Geography Class X)</li>
+                <li>NCERT, <i>India and the Contemporary World II</i> (History Class X)</li>
+                <li>NCERT, <i>Understanding Economic Development</i> (Economics Class X)</li>
+            </ul>
+        </li>
+        <li><b>Websites:</b>
+            <ul>
+                <li>Official Website of Odisha Tourism</li>
+                <li>Handlooms, Textiles & Handicrafts Department, Govt. of Odisha</li>
+                <li>Ministry of Textiles, Government of India (Data on GI Tags)</li>
+            </ul>
+        </li>
+        <li><b>Articles/Newspapers:</b>
+            <ul>
+                <li><span class="placeholder">["The Weavers of Bargarh"]</span>, <span class="placeholder">[Name of Newspaper: The Hindu / The Sambad]</span></li>
+            </ul>
+        </li>
+    </ul>
+
+</body>
+</html>
